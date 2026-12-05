@@ -1,0 +1,36 @@
+app/layout.tsx
+  s_a18c5d50808a16::t_fd78a9452f1e49 1-2,6-12,14,16-17,20-31,38-39
+lib/content.ts
+  s_a18c5d50808a16::t_94b36f9d2e7a87 74-75
+  s_a18c5d50808a16::t_3f249235329ae8 39
+  s_a18c5d50808a16::t_3f5ac49942901d 1-24,27-38,40-45,48-73,76-136
+  s_a18c5d50808a16::t_de454035de96c7 25-26
+  s_a18c5d50808a16::t_6e524857f9dfc1 46-47
+components/pricing.tsx
+  s_a18c5d50808a16::t_3671c0f4671065 1-114
+components/site-nav.tsx
+  s_a18c5d50808a16::t_346328d725849c 1-39
+app/globals.css
+  s_a18c5d50808a16::t_55a31a49e3611f 7-8,10-23,25-36,41,69-71,77,80-104
+components/work-grid.tsx
+  s_a18c5d50808a16::t_f4e1d470998259 1-70
+app/page.tsx
+  s_a18c5d50808a16::t_ee909bc4df0cc7 1,3-55,57-64,66-107,109-149,152-167
+  s_a18c5d50808a16::t_c2ab07a48dfbc2 65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "617ff055194499980e3b4cbaba9351a13ee795dc",
+  "prompts": {},
+  "sessions": {
+    "s_a18c5d50808a16": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3ee0546c-f6b1-48bf-91c2-17bdfb19d36b",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "massion <massion_lai@126.com>"
+    }
+  }
+}
