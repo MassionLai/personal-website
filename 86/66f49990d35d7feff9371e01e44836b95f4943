@@ -1,0 +1,57 @@
+README.md
+  s_a18c5d50808a16::t_67c03027bd238d 1-21
+pnpm-workspace.yaml
+  s_a18c5d50808a16::t_67c03027bd238d 1-6
+postcss.config.mjs
+  s_a18c5d50808a16::t_67c03027bd238d 1-7
+tsconfig.json
+  s_a18c5d50808a16::t_67c03027bd238d 1-34
+package.json
+  s_a18c5d50808a16::t_67c03027bd238d 1-39
+.gitignore
+  s_a18c5d50808a16::t_6aeba8fef643bd 1-39
+.prettierignore
+  s_a18c5d50808a16::t_042983ed0ae550 1-7
+.prettierrc
+  s_a18c5d50808a16::t_5973260c57cf2f 1-11
+AGENTS.md
+  s_a18c5d50808a16::t_d4e3f652678a2d 1-9
+CLAUDE.md
+  s_a18c5d50808a16::t_8e43bed73c2e95 1
+app/globals.css
+  s_a18c5d50808a16::t_c54f1211b5b002 1-132
+app/layout.tsx
+  s_a18c5d50808a16::t_0840994b7f214d 1-32
+app/page.tsx
+  s_a18c5d50808a16::t_5e3c0ec30148ed 1-19
+components.json
+  s_a18c5d50808a16::t_5bc59f8d3de176 1-25
+components/theme-provider.tsx
+  s_a18c5d50808a16::t_17a878699be3df 1-71
+components/ui/button.tsx
+  s_a18c5d50808a16::t_d0eb455e557ce8 1-55
+eslint.config.mjs
+  s_a18c5d50808a16::t_b62a32732375ac 1-18
+lib/utils.ts
+  s_a18c5d50808a16::t_57ee5baaba9fa2 1
+next.config.ts
+  s_a18c5d50808a16::t_6989316a5b5dac 1-5
+pnpm-lock.yaml
+  s_a18c5d50808a16::t_ac1c03368dd3f5 1-5519
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8666f49990d35d7feff9371e01e44836b95f4943",
+  "prompts": {},
+  "sessions": {
+    "s_a18c5d50808a16": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3ee0546c-f6b1-48bf-91c2-17bdfb19d36b",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "massion <massion_lai@126.com>"
+    }
+  }
+}
