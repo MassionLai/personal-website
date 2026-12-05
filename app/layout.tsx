@@ -1,17 +1,33 @@
-import { Geist, Geist_Mono, Outfit, Oxanium } from "next/font/google"
+import type { Metadata } from "next"
+import { Fraunces, Manrope } from "next/font/google"
 
 import "./globals.css"
-import { ThemeProvider } from "@/components/theme-provider"
-import { cn } from "@/lib/utils";
 
-const oxaniumHeading = Oxanium({subsets:['latin'],variable:'--font-heading'});
-
-const outfit = Outfit({subsets:['latin'],variable:'--font-sans'})
-
-const fontMono = Geist_Mono({
+const fraunces = Fraunces({
   subsets: ["latin"],
-  variable: "--font-mono",
+  variable: "--font-serif",
+  weight: ["300", "400", "500"],
+  style: ["normal", "italic"],
+  display: "swap",
 })
+
+const manrope = Manrope({
+  subsets: ["latin"],
+  variable: "--font-sans",
+  display: "swap",
+})
+
+export const metadata: Metadata = {
+  title: "Elena Márquez — Photographer",
+  description:
+    "Elena Márquez is a photographer working between landscape, portraiture and quiet, documentary moments. Based in Lisbon, available for commissions worldwide.",
+  openGraph: {
+    title: "Elena Márquez — Photographer",
+    description:
+      "Landscape, portraiture and documentary photography. Based in Lisbon, available worldwide.",
+    type: "website",
+  },
+}
 
 export default function RootLayout({
   children,
@@ -19,14 +35,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html
-      lang="en"
-      suppressHydrationWarning
-      className={cn("antialiased", fontMono.variable, "font-sans", outfit.variable, oxaniumHeading.variable)}
-    >
-      <body>
-        <ThemeProvider>{children}</ThemeProvider>
-      </body>
+    <html lang="en" className={`${fraunces.variable} ${manrope.variable} antialiased`}>
+      <body>{children}</body>
     </html>
   )
 }
