@@ -16,7 +16,7 @@ function frameClass(span: Work["span"]) {
 
 function WorkItem({ work, index }: { work: Work; index: number }) {
   return (
-    <figure className="mb-6 break-inside-avoid md:mb-8">
+    <figure className="flex flex-col">
       <div
         className={cn(
           "group relative overflow-hidden bg-muted",
@@ -59,7 +59,7 @@ export function WorkGrid() {
           </p>
         </div>
 
-        <div className="columns-1 gap-6 sm:columns-2 md:gap-8 lg:columns-3">
+        <div className="grid grid-cols-1 gap-x-6 gap-y-8 sm:grid-cols-2 md:gap-x-8 lg:grid-cols-3">
           {works.map((work, index) => (
             <WorkItem key={work.src} work={work} index={index} />
           ))}
